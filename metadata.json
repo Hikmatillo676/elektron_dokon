@@ -1,0 +1,6 @@
+{
+  "name": "Elektronika Do'koni - Arduino & ESP32",
+  "description": "Arduino, ESP32 va elektronika komponentlarini qulay va oson xarid qilish do'koni. Qidiruv, chegirmalar va oson buyurtma berish imkoniyati.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
